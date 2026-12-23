@@ -1,0 +1,6 @@
+{
+  "name": "OoruToCity",
+  "description": "Don't Just Find a Home. Find Your New Beginning. India-wide rental accommodation, roommate matching, and city settlement platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
